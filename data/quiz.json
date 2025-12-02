@@ -1,0 +1,911 @@
+{
+  "a2": [
+    {
+      "en": "run",
+      "uz": "yugurmoq",
+      "options": [
+        "suzmoq",
+        "uchmoq",
+        "yugurmoq"
+      ]
+    },
+    {
+      "en": "swim",
+      "uz": "suzmoq",
+      "options": [
+        "ko‘rmoq",
+        "suzmoq",
+        "eshitmoq"
+      ]
+    },
+    {
+      "en": "walk",
+      "uz": "yurmoq",
+      "options": [
+        "yemoq",
+        "uxlamoq",
+        "yurmoq"
+      ]
+    },
+    {
+      "en": "eat",
+      "uz": "yemoq",
+      "options": [
+        "ichmoq",
+        "yemoq",
+        "yig‘lamoq"
+      ]
+    },
+    {
+      "en": "drink",
+      "uz": "ichmoq",
+      "options": [
+        "ichmoq",
+        "yozmoq",
+        "o‘qimoq"
+      ]
+    },
+    {
+      "en": "read",
+      "uz": "o‘qimoq",
+      "options": [
+        "o‘qimoq",
+        "o‘ynamoq",
+        "ichmoq"
+      ]
+    },
+    {
+      "en": "write",
+      "uz": "yozmoq",
+      "options": [
+        "yozmoq",
+        "aytmoq",
+        "o‘ylamoq"
+      ]
+    },
+    {
+      "en": "sleep",
+      "uz": "uxlamoq",
+      "options": [
+        "uyg‘oq bo‘lmoq",
+        "uxlamoq",
+        "o‘qitmoq"
+      ]
+    },
+    {
+      "en": "buy",
+      "uz": "sotib olmoq",
+      "options": [
+        "sotmoq",
+        "sotib olmoq",
+        "so‘ramoq"
+      ]
+    },
+    {
+      "en": "sell",
+      "uz": "sotmoq",
+      "options": [
+        "sotmoq",
+        "olmoq",
+        "bermoq"
+      ]
+    },
+    {
+      "en": "open",
+      "uz": "ochmoq",
+      "options": [
+        "yopmoq",
+        "ochmoq",
+        "ta’mirlamoq"
+      ]
+    },
+    {
+      "en": "close",
+      "uz": "yopmoq",
+      "options": [
+        "yopmoq",
+        "ko‘rmoq",
+        "kesmoq"
+      ]
+    },
+    {
+      "en": "big",
+      "uz": "katta",
+      "options": [
+        "kichik",
+        "katta",
+        "yangi"
+      ]
+    },
+    {
+      "en": "small",
+      "uz": "kichik",
+      "options": [
+        "katta",
+        "qalin",
+        "kichik"
+      ]
+    },
+    {
+      "en": "hot",
+      "uz": "issiq",
+      "options": [
+        "issiq",
+        "sovuq",
+        "sho‘r"
+      ]
+    },
+    {
+      "en": "cold",
+      "uz": "sovuq",
+      "options": [
+        "sovuq",
+        "issiqlik",
+        "quruq"
+      ]
+    },
+    {
+      "en": "friend",
+      "uz": "do‘st",
+      "options": [
+        "dushman",
+        "tanish",
+        "do‘st"
+      ]
+    },
+    {
+      "en": "family",
+      "uz": "oila",
+      "options": [
+        "oila",
+        "ish",
+        "o‘yin"
+      ]
+    },
+    {
+      "en": "city",
+      "uz": "shahar",
+      "options": [
+        "qishloq",
+        "shahar",
+        "uy"
+      ]
+    },
+    {
+      "en": "village",
+      "uz": "qishloq",
+      "options": [
+        "qishloq",
+        "shahar",
+        "bog‘"
+      ]
+    },
+    {
+      "en": "teacher",
+      "uz": "o‘qituvchi",
+      "options": [
+        "o‘quvchi",
+        "o‘qituvchi",
+        "haydovchi"
+      ]
+    },
+    {
+      "en": "student",
+      "uz": "o‘quvchi",
+      "options": [
+        "o‘qituvchi",
+        "o‘quvchi",
+        "ishchi"
+      ]
+    },
+    {
+      "en": "market",
+      "uz": "bozor",
+      "options": [
+        "uy",
+        "bozor",
+        "maktab"
+      ]
+    },
+    {
+      "en": "book",
+      "uz": "kitob",
+      "options": [
+        "qalam",
+        "kitob",
+        "kuz"
+      ]
+    },
+    {
+      "en": "apple",
+      "uz": "olma",
+      "options": [
+        "banan",
+        "olma",
+        "anor"
+      ]
+    }
+  ],
+  "b1": [
+    {
+      "en": "improve",
+      "uz": "yaxshilamoq",
+      "options": [
+        "yaxshilamoq",
+        "yomonlashtirmoq",
+        "o‘zgartirmoq"
+      ]
+    },
+    {
+      "en": "suggest",
+      "uz": "taklif qilmoq",
+      "options": [
+        "rad etmoq",
+        "taklif qilmoq",
+        "qabul qilmoq"
+      ]
+    },
+    {
+      "en": "decide",
+      "uz": "qaror qilmoq",
+      "options": [
+        "qaror qilmoq",
+        "tasdiqlamoq",
+        "rad etmoq"
+      ]
+    },
+    {
+      "en": "explain",
+      "uz": "tushuntirmoq",
+      "options": [
+        "yashirmoq",
+        "tushuntirmoq",
+        "eslab qolmoq"
+      ]
+    },
+    {
+      "en": "include",
+      "uz": "o‘z ichiga olmoq",
+      "options": [
+        "tashlab ketmoq",
+        "o‘z ichiga olmoq",
+        "bo‘lib yubormoq"
+      ]
+    },
+    {
+      "en": "discover",
+      "uz": "kashf qilmoq",
+      "options": [
+        "yo‘qotmoq",
+        "kashf qilmoq",
+        "qidirib topmoq"
+      ]
+    },
+    {
+      "en": "prefer",
+      "uz": "afzal ko‘rmoq",
+      "options": [
+        "yomon ko‘rmoq",
+        "afzal ko‘rmoq",
+        "teng ko‘rmoq"
+      ]
+    },
+    {
+      "en": "arrive",
+      "uz": "yetib kelmoq",
+      "options": [
+        "ketmoq",
+        "yetib kelmoq",
+        "yo‘qolmoq"
+      ]
+    },
+    {
+      "en": "choose",
+      "uz": "tanlamoq",
+      "options": [
+        "o‘chirmoq",
+        "tanlamoq",
+        "bo‘yamoq"
+      ]
+    },
+    {
+      "en": "repair",
+      "uz": "ta’mirlamoq",
+      "options": [
+        "buzmoq",
+        "ta’mirlamoq",
+        "sotib olmoq"
+      ]
+    },
+    {
+      "en": "borrow",
+      "uz": "qarzga olmoq",
+      "options": [
+        "berib yubormoq",
+        "qarzga olmoq",
+        "sotmoq"
+      ]
+    },
+    {
+      "en": "lend",
+      "uz": "qarz bermoq",
+      "options": [
+        "qarz bermoq",
+        "qarzga olmoq",
+        "olib qo‘ymoq"
+      ]
+    },
+    {
+      "en": "promise",
+      "uz": "va’da bermoq",
+      "options": [
+        "va’da bermoq",
+        "rad etmoq",
+        "eslatmoq"
+      ]
+    },
+    {
+      "en": "hurry",
+      "uz": "shoshilmoq",
+      "options": [
+        "sekinlashmoq",
+        "shoshilmoq",
+        "to‘xtamoq"
+      ]
+    },
+    {
+      "en": "avoid",
+      "uz": "qochmoq (oldini olmoq)",
+      "options": [
+        "yuzlashmoq",
+        "qochmoq (oldini olmoq)",
+        "izlab topmoq"
+      ]
+    },
+    {
+      "en": "behave",
+      "uz": "o‘zini tutmoq",
+      "options": [
+        "o‘qimoq",
+        "o‘zini tutmoq",
+        "chalg‘imoq"
+      ]
+    },
+    {
+      "en": "complain",
+      "uz": "shikoyat qilmoq",
+      "options": [
+        "maqtamoq",
+        "shikoyat qilmoq",
+        "ko‘nmoq"
+      ]
+    },
+    {
+      "en": "compare",
+      "uz": "solishtirmoq",
+      "options": [
+        "taqqoslamoq",
+        "solishtirmoq",
+        "ajratmoq"
+      ]
+    },
+    {
+      "en": "deliver",
+      "uz": "yetkazib bermoq",
+      "options": [
+        "olib ketmoq",
+        "yetkazib bermoq",
+        "to‘plamoq"
+      ]
+    },
+    {
+      "en": "prepare",
+      "uz": "tayyorlamoq",
+      "options": [
+        "buzmoq",
+        "tayyorlamoq",
+        "qoldirmoq"
+      ]
+    },
+    {
+      "en": "protect",
+      "uz": "himoya qilmoq",
+      "options": [
+        "zarar yetkazmoq",
+        "himoya qilmoq",
+        "taslim bo‘lmoq"
+      ]
+    },
+    {
+      "en": "reduce",
+      "uz": "kamaytirmoq",
+      "options": [
+        "ko‘paytirmoq",
+        "kamaytirmoq",
+        "bo‘lishmoq"
+      ]
+    },
+    {
+      "en": "increase",
+      "uz": "ko‘paytirmoq",
+      "options": [
+        "kamaytirmoq",
+        "ko‘paytirmoq",
+        "taqsimlamoq"
+      ]
+    },
+    {
+      "en": "succeed",
+      "uz": "muvaffaq bo‘lmoq",
+      "options": [
+        "muvaffaq bo‘lmoq",
+        "mag‘lub bo‘lmoq",
+        "urinishni to‘xtatmoq"
+      ]
+    },
+    {
+      "en": "waste",
+      "uz": "isrof qilmoq",
+      "options": [
+        "tejamoq",
+        "isrof qilmoq",
+        "topmoq"
+      ]
+    }
+  ],
+  "b2": [
+    {
+      "en": "assume",
+      "uz": "faraz qilmoq",
+      "options": [
+        "rad etmoq",
+        "faraz qilmoq",
+        "tasdiqlamoq"
+      ]
+    },
+    {
+      "en": "justify",
+      "uz": "asoslamoq",
+      "options": [
+        "yashirmoq",
+        "asoslamoq",
+        "rad etmoq"
+      ]
+    },
+    {
+      "en": "interpret",
+      "uz": "talqin qilmoq",
+      "options": [
+        "talqin qilmoq",
+        "e’lon qilmoq",
+        "yo‘q qilmoq"
+      ]
+    },
+    {
+      "en": "negotiate",
+      "uz": "muzokara qilmoq",
+      "options": [
+        "kelishmoq",
+        "muzokara qilmoq",
+        "bahslashmoq"
+      ]
+    },
+    {
+      "en": "maintain",
+      "uz": "saqlab turmoq",
+      "options": [
+        "buzmoq",
+        "saqlab turmoq",
+        "almashtirmoq"
+      ]
+    },
+    {
+      "en": "acquire",
+      "uz": "qo‘lga kiritmoq",
+      "options": [
+        "yo‘qotmoq",
+        "qo‘lga kiritmoq",
+        "taqsimlamoq"
+      ]
+    },
+    {
+      "en": "conduct",
+      "uz": "o‘tkazmoq (tadqiqot)",
+      "options": [
+        "yutmoq",
+        "o‘tkazmoq (tadqiqot)",
+        "to‘xtatmoq"
+      ]
+    },
+    {
+      "en": "pursue",
+      "uz": "quvib bormoq",
+      "options": [
+        "voz kechmoq",
+        "quvib bormoq",
+        "qaytmoq"
+      ]
+    },
+    {
+      "en": "emerge",
+      "uz": "paydo bo‘lmoq",
+      "options": [
+        "yo‘qolmoq",
+        "paydo bo‘lmoq",
+        "yashirinmoq"
+      ]
+    },
+    {
+      "en": "decline",
+      "uz": "rad etmoq / pasaymoq",
+      "options": [
+        "oshmoq",
+        "rad etmoq / pasaymoq",
+        "qabul qilmoq"
+      ]
+    },
+    {
+      "en": "reinforce",
+      "uz": "mustahkamlash",
+      "options": [
+        "buzish",
+        "mustahkamlash",
+        "yengillashtirish"
+      ]
+    },
+    {
+      "en": "recognize",
+      "uz": "tanimoq",
+      "options": [
+        "unutmoq",
+        "tanimoq",
+        "yashirmoq"
+      ]
+    },
+    {
+      "en": "address",
+      "uz": "muammoni ko‘tarib chiqmoq",
+      "options": [
+        "e’tiborsiz qoldirmoq",
+        "muammoni ko‘tarib chiqmoq",
+        "maqtamoq"
+      ]
+    },
+    {
+      "en": "ensure",
+      "uz": "ta’minlamoq",
+      "options": [
+        "to‘sqinlik qilmoq",
+        "ta’minlamoq",
+        "taxmin qilmoq"
+      ]
+    },
+    {
+      "en": "enable",
+      "uz": "imkon yaratmoq",
+      "options": [
+        "cheklamoq",
+        "imkon yaratmoq",
+        "yashirmoq"
+      ]
+    },
+    {
+      "en": "resolve",
+      "uz": "hal qilmoq",
+      "options": [
+        "murakkablashtirmoq",
+        "hal qilmoq",
+        "rad etmoq"
+      ]
+    },
+    {
+      "en": "implement",
+      "uz": "amalga oshirmoq",
+      "options": [
+        "rejalashtirmoq",
+        "amalga oshirmoq",
+        "e’lon qilmoq"
+      ]
+    },
+    {
+      "en": "outline",
+      "uz": "qisqacha bayon qilmoq",
+      "options": [
+        "bekor qilmoq",
+        "qisqacha bayon qilmoq",
+        "chalkashtirmoq"
+      ]
+    },
+    {
+      "en": "assess",
+      "uz": "baholamoq",
+      "options": [
+        "rad etmoq",
+        "baholamoq",
+        "yuvmoq"
+      ]
+    },
+    {
+      "en": "exceed",
+      "uz": "oshib ketmoq",
+      "options": [
+        "kam bo‘lmoq",
+        "oshib ketmoq",
+        "to‘xtamoq"
+      ]
+    },
+    {
+      "en": "approve",
+      "uz": "ma’qullamoq",
+      "options": [
+        "rad etmoq",
+        "ma’qullamoq",
+        "talqin qilmoq"
+      ]
+    },
+    {
+      "en": "derive",
+      "uz": "kelib chiqmoq",
+      "options": [
+        "kelib chiqmoq",
+        "g‘oyib bo‘lmoq",
+        "topmoq"
+      ]
+    },
+    {
+      "en": "obtain",
+      "uz": "qo‘lga kiritmoq",
+      "options": [
+        "yo‘qotmoq",
+        "qo‘lga kiritmoq",
+        "chetlab o‘tmoq"
+      ]
+    },
+    {
+      "en": "sustain",
+      "uz": "barqaror ushlamoq",
+      "options": [
+        "to‘xtatmoq",
+        "barqaror ushlamoq",
+        "bo‘shatmoq"
+      ]
+    },
+    {
+      "en": "omit",
+      "uz": "tashlab ketmoq",
+      "options": [
+        "qo‘shmoq",
+        "tashlab ketmoq",
+        "ajratmoq"
+      ]
+    }
+  ],
+  "c1": [
+    {
+      "en": "scrutinize",
+      "uz": "sinchiklab tekshirmoq",
+      "options": [
+        "yopib qo‘ymoq",
+        "sinchiklab tekshirmoq",
+        "taxmin qilmoq"
+      ]
+    },
+    {
+      "en": "alleviate",
+      "uz": "yengillashtirmoq",
+      "options": [
+        "kuchaytirmoq",
+        "yengillashtirmoq",
+        "rad etmoq"
+      ]
+    },
+    {
+      "en": "underscore",
+      "uz": "ta’kidlamoq",
+      "options": [
+        "bekor qilmoq",
+        "ta’kidlamoq",
+        "e’tiborsiz qoldirmoq"
+      ]
+    },
+    {
+      "en": "disseminate",
+      "uz": "tarqatmoq",
+      "options": [
+        "yig‘moq",
+        "tarqatmoq",
+        "yashirmoq"
+      ]
+    },
+    {
+      "en": "contemplate",
+      "uz": "mulohaza qilmoq",
+      "options": [
+        "tez qaror qilmoq",
+        "mulohaza qilmoq",
+        "unutmoq"
+      ]
+    },
+    {
+      "en": "mitigate",
+      "uz": "yumshatmoq",
+      "options": [
+        "keskinlashtirmoq",
+        "yumshatmoq",
+        "bevosita qilmoq"
+      ]
+    },
+    {
+      "en": "expedite",
+      "uz": "tezlashtirmoq",
+      "options": [
+        "sekinlashtirmoq",
+        "tezlashtirmoq",
+        "bekitmoq"
+      ]
+    },
+    {
+      "en": "subsume",
+      "uz": "o‘z ichiga olmoq",
+      "options": [
+        "chetlatmoq",
+        "o‘z ichiga olmoq",
+        "bo‘lib yubormoq"
+      ]
+    },
+    {
+      "en": "elucidate",
+      "uz": "yoritib bermoq",
+      "options": [
+        "yashirmoq",
+        "yoritib bermoq",
+        "bo‘yab ko‘rsatmoq"
+      ]
+    },
+    {
+      "en": "repudiate",
+      "uz": "rad etmoq",
+      "options": [
+        "qabul qilmoq",
+        "rad etmoq",
+        "tasdiqlamoq"
+      ]
+    },
+    {
+      "en": "ameliorate",
+      "uz": "yaxshilamoq",
+      "options": [
+        "yomonlashtirmoq",
+        "yaxshilamoq",
+        "to‘xtatmoq"
+      ]
+    },
+    {
+      "en": "pervasive",
+      "uz": "keng tarqalgan",
+      "options": [
+        "noaniq",
+        "keng tarqalgan",
+        "qisqa muddatli"
+      ]
+    },
+    {
+      "en": "convoluted",
+      "uz": "chigal",
+      "options": [
+        "aniq",
+        "chigal",
+        "sodda"
+      ]
+    },
+    {
+      "en": "fortuitous",
+      "uz": "kutilmagan (baxtli tasodif)",
+      "options": [
+        "maqsadli",
+        "kutilmagan (baxtli tasodif)",
+        "zaruriy"
+      ]
+    },
+    {
+      "en": "ubiquitous",
+      "uz": "har yerda uchraydigan",
+      "options": [
+        "kamdan-kam",
+        "har yerda uchraydigan",
+        "yagona"
+      ]
+    },
+    {
+      "en": "ambiguous",
+      "uz": "noaniq ma’noli",
+      "options": [
+        "aniq",
+        "noaniq ma’noli",
+        "yoqimli"
+      ]
+    },
+    {
+      "en": "deleterious",
+      "uz": "zararli",
+      "options": [
+        "foydali",
+        "zararli",
+        "betaraf"
+      ]
+    },
+    {
+      "en": "equivocal",
+      "uz": "tushunarsiz, ikki ma’noli",
+      "options": [
+        "aniq",
+        "tushunarsiz, ikki ma’noli",
+        "ochiq"
+      ]
+    },
+    {
+      "en": "ossify",
+      "uz": "qotib qolmoq",
+      "options": [
+        "yumshamoq",
+        "qotib qolmoq",
+        "tezlashmoq"
+      ]
+    },
+    {
+      "en": "obfuscate",
+      "uz": "chalkashtirmoq",
+      "options": [
+        "aniqlashtirmoq",
+        "chalkashtirmoq",
+        "qisqartirmoq"
+      ]
+    },
+    {
+      "en": "capricious",
+      "uz": "o‘zgaruvchan",
+      "options": [
+        "barqaror",
+        "o‘zgaruvchan",
+        "ijodkor"
+      ]
+    },
+    {
+      "en": "pragmatic",
+      "uz": "amaliy",
+      "options": [
+        "nazariy",
+        "amaliy",
+        "befoyda"
+      ]
+    },
+    {
+      "en": "salient",
+      "uz": "asosiy, ajralib turadigan",
+      "options": [
+        "ikkinchi darajali",
+        "asosiy, ajralib turadigan",
+        "yashirin"
+      ]
+    },
+    {
+      "en": "rescind",
+      "uz": "bekor qilmoq",
+      "options": [
+        "tasdiqlamoq",
+        "bekor qilmoq",
+        "yashirmoq"
+      ]
+    },
+    {
+      "en": "harbinger",
+      "uz": "xabar beruvchi belgisi",
+      "options": [
+        "oqibat",
+        "xabar beruvchi belgisi",
+        "cheklov"
+      ]
+    }
+  ],
+  "mix": []
+}
